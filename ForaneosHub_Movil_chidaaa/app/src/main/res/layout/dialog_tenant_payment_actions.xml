@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="16dp"
+    app:cardCornerRadius="24dp"
+    app:cardElevation="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvPaymentDialogTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gestión de Pagos"
+            android:textAppearance="@style/TextAppearance.Material3.TitleLarge"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Selecciona una acción para el inquilino"
+            android:textAppearance="@style/TextAppearance.Material3.BodySmall"
+            android:textColor="@color/on_surface_variant" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnGeneratePayment"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Generar Cobro del Mes"
+            android:textColor="#2E7D32"
+            app:backgroundTint="#E8F5E9"
+            app:icon="@android:drawable/ic_menu_add"
+            app:iconTint="#2E7D32" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnRemindPayment"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Recordar Pago"
+            android:textColor="#F59E0B"
+            app:backgroundTint="#FFF7ED"
+            app:icon="@android:drawable/ic_dialog_info"
+            app:iconTint="#F59E0B" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnValidatePayment"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Validar Comprobante"
+            android:textColor="#3B82F6"
+            app:backgroundTint="#EFF6FF"
+            app:icon="@android:drawable/ic_menu_search"
+            app:iconTint="#3B82F6" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCancelPaymentActions"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Cerrar"
+            android:textColor="@color/app_red" />
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

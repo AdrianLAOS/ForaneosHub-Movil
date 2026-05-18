@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Palette: Predominant White and Green -->
+    <color name="app_green">#10B981</color>
+    <color name="app_green_dark">#059669</color>
+    <color name="app_green_light">#D1FAE5</color>
+
+    <color name="primary">#10B981</color>
+    <color name="primary_variant">#059669</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <color name="secondary">#10B981</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <!-- Backgrounds -->
+    <color name="background">#F9FAFB</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="on_surface">#111827</color>
+    <color name="on_surface_variant">#4B5563</color>
+
+    <!-- Color mapping to avoid compilation errors -->
+    <color name="gray_dark">#111827</color>
+    <color name="app_dark_gray">#111827</color>
+    <color name="app_orange">#10B981</color>
+    <color name="neon_orange">#10B981</color>
+    <color name="app_black">#000000</color>
+
+    <!-- Functional -->
+    <color name="error">#EF4444</color>
+    <color name="app_red">#EF4444</color>
+    <color name="warning">#F59E0B</color>
+    <color name="success">#10B981</color>
+
+    <!-- Icons and Variations -->
+    <color name="app_blue_icon">#3B82F6</color>
+    <color name="app_purple_icon">#8B5CF6</color>
+    <color name="app_blue_light">#EFF6FF</color>
+    <color name="app_purple_light">#F5F3FF</color>
+    <color name="app_red_light">#FEF2F2</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_light">#F3F4F6</color>
+
+    <!-- Selection Screen -->
+    <color name="selection_bg_start">#10B981</color>
+    <color name="selection_bg_end">#059669</color>
+
+    <!-- Status Colors -->
+    <color name="status_paid">#D1FAE5</color>
+    <color name="status_paid_text">#065F46</color>
+    <color name="status_pending">#FEF3C7</color>
+    <color name="status_pending_text">#92400E</color>
+</resources>
